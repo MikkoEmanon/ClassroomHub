@@ -81,7 +81,7 @@ async function student(){
   }[tool]||'<textarea id="a" maxlength="1000" aria-label="Your message" placeholder="Type here…"></textarea>';
   app.innerHTML=`<header><b>${esc(s.course)}</b><span class="grow"></span><small>${esc(s.lesson)}</small></header>
   <main class="pad"><h2>${T[tool][0]}</h2><p class="mute">${T[tool][1]}</p>
-  ${s.accepting?(tool==='confidence'?f+'<p class="small mute">Tap another number to change your rating.</p>':`${f}<button class="btn send" data-a="send">Send anonymously</button>`):'<p class="mute">Submissions are closed.</p>'}
+  ${s.accepting?(tool==='confidence'?f:`${f}<button class="btn send" data-a="send">Send anonymously</button>`):'<p class="mute">Submissions are closed.</p>'}
   <p class="${msg.startsWith('Sent')?'ok':'err'}">${msg}</p>
   ${tool==='question'&&s.share?'<h3>Questions from the class — tap ▲ to upvote</h3><div id="wall"></div>':''}
   <p class="small mute">Anonymous, relax)</p></main>
