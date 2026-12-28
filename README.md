@@ -1,8 +1,8 @@
 # ClassroomHub
 
-My little classroom response app. Students join from one permanent link per course. 
+My little classroom feedback app. Students join from one permanent link per course. 
 
-No names, no account, no sign-up.
+No names, no account, no sign-up, relax.
 
 ## Student's side
 
