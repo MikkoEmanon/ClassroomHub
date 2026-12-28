@@ -193,7 +193,7 @@ function panel(c){
  if(!v)return h+'<p class="mute">No live session. Activate a lesson in Overview.</p>';
  if(t==='confidence'){
   const n=[1,2,3,4,5].map(i=>es.filter(e=>e.rating===i).length),tot=es.length,mx=Math.max(1,...n);
-  return h+`<div class="card"><b style="font-size:32px">${tot?(es.reduce((a,e)=>a+e.rating,0)/tot).toFixed(1):'–'}</b> <span class="mute">/ 5 · ${tot} responses</span>${n.map((x,i)=>`<div class="bar"><b>${i+1}</b><div><i style="width:${x/mx*100}%"></i></div><span>${x}</span></div>`).join('')}</div>`;
+  return h+`<div class="card"><b style="font-size:32px">${tot?(es.reduce((a,e)=>a+e.rating,0)/tot).toFixed(1):'–'}</b> <span class="mute">/ 5 · ${tot} responses</span>${[4,3,2,1,0].map(i=>`<div class="bar"><b>${i+1}</b><div><i style="width:${n[i]/mx*100}%"></i></div><span>${n[i]}</span></div>`).join('')}</div>`;
  }
  let list=es;
  if(t==='question')list=es.slice().sort((a,b)=>(st.votes[b.id]||0)-(st.votes[a.id]||0));
