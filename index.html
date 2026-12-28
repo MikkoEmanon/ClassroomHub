@@ -84,7 +84,7 @@ async function student(){
   ${s.accepting?(tool==='confidence'?f+'<p class="small mute">Tap another number to change your rating.</p>':`${f}<button class="btn send" data-a="send">Send anonymously</button>`):'<p class="mute">Submissions are closed.</p>'}
   <p class="${msg.startsWith('Sent')?'ok':'err'}">${msg}</p>
   ${tool==='question'&&s.share?'<h3>Questions from the class — tap ▲ to upvote</h3><div id="wall"></div>':''}
-  <p class="small mute">Anonymous: no name or account needed.</p></main>
+  <p class="small mute">Anonymous, relax)</p></main>
   <div class="bottom">${ts.map(t=>`<button data-a="tab" data-v="${t}" class="${t===tool?'on':''}"><span aria-hidden="true">${SH[t][0]}</span>${SH[t][1]}</button>`).join('')}</div>`;
   if(keep.a!=null&&$('#a'))$('#a').value=keep.a;if(keep.b!=null&&$('#b'))$('#b').value=keep.b;
   loadWall()};
